@@ -1,0 +1,41 @@
+=== USBH_MIDI - USB MIDI class driver for Arduino USB Host Shield 2.0 Library ===
+
+'''Device List'''
+{| class="wikitable"
+|-
+!Vendor
+!Product 
+!USB Vendor ID
+!USB Product ID
+!USB Class
+!Remarks
+|-
+|KORG
+|nanoKEY
+|0x0944
+|0x010d
+|AUDIO/MIDI Streaming
+|
+|-
+|KORG
+|nanoPAD
+|0x0944
+|0x010e
+|AUDIO/MIDI Streaming
+|Trigger Pad not work
+|-
+|KORG
+|nanoKONTROL
+|0x0944
+|0x010f
+|AUDIO/MIDI Streaming
+|
+|-
+|Roland
+|UM-ONE
+|0x0582
+|0x012a
+|Vendor Specific
+|In/Out work.
+|-
+|}
