@@ -40,4 +40,10 @@ If your device is work, pleas tell me your device infomation.
 |Vendor Specific
 |In/Out work.
 |-
+|M-Audio
+|Keystation 61es
+|0x0A4D
+|0x0091
+|AUDIO/MIDI Streaming
+|Pitch Bend/Modulation wheels work too.
 |}
