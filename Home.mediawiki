@@ -46,4 +46,11 @@ If your device is work, pleas tell me your device infomation.
 |0x0091
 |AUDIO/MIDI Streaming
 |Pitch Bend/Modulation wheels work too.
+|-
+|AKAI
+|MPK mimi
+|0x09E8
+|0x007C
+|AUDIO/MIDI Streaming
+|
 |}
