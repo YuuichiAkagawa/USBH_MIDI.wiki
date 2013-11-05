@@ -53,4 +53,11 @@ If your device is work, pleas tell me your device infomation.
 |0x007C
 |AUDIO/MIDI Streaming
 |
+|-
+|Novation
+|LaunchPad Mini
+|0x1235
+|0x0036
+|AUDIO/MIDI Streaming
+|
 |}
