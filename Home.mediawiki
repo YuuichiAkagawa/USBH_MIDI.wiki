@@ -66,5 +66,6 @@ If your device is work, pleas tell me your device infomation.
 |0x1F38
 |0x001E
 |AUDIO/MIDI Streaming
-||}
+|
+|}
 
