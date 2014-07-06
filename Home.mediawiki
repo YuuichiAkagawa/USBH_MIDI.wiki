@@ -67,5 +67,12 @@ If your device is work, pleas tell me your device infomation.
 |0x001E
 |AUDIO/MIDI Streaming
 |
+|-
+|SwitchScience/Aides Technology
+|eVY1 Shield
+|0x2938
+|0x0102
+|AUDIO/MIDI Streaming
+|
 |}
 
