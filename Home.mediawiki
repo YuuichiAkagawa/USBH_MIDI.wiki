@@ -40,6 +40,13 @@ If your device is work, please tell me your device information.
 |Vendor Specific
 |In/Out work.
 |-
+|Yamaha
+|Portable Grand
+|0x0499
+|0x1036
+|Vendor Specific
+|
+|-
 |M-Audio
 |Keystation 61es
 |0x0A4D
