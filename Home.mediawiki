@@ -43,7 +43,7 @@ If your device is work, please tell me your device information.
 |Yamaha
 |Portable Grand
 |0x0499
-|0x1036
+|0x1039
 |Vendor Specific
 |
 |-
