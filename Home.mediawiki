@@ -33,6 +33,13 @@ If your device is work, please tell me your device information.
 |AUDIO/MIDI Streaming
 |
 |-
+|KORG
+|MPK Mini (MK1)
+|0x0944
+|0x010f
+|AUDIO/MIDI Streaming
+|
+|-
 |Roland
 |UM-ONE
 |0x0582
@@ -88,4 +95,3 @@ If your device is work, please tell me your device information.
 |0x3548
 |AUDIO/MIDI Streaming
 |}
-
