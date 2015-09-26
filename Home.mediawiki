@@ -75,6 +75,13 @@ If your device is work, please tell me your device information.
 |AUDIO/MIDI Streaming
 |
 |-
+|Novation
+|LaunchPad S
+|0x1235
+|0x0036
+|In/Out work.
+|
+|-
 |Keith McMillen
 |QuNeo
 |0x1F38
