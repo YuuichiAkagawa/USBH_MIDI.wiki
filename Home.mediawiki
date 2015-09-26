@@ -73,14 +73,14 @@ If your device is work, please tell me your device information.
 |0x1235
 |0x0036
 |AUDIO/MIDI Streaming
-|
+|https://github.com/mmaisterrena/Launchduino_Pro
 |-
 |Novation
 |LaunchPad S
 |0x1235
 |0x0036
 |In/Out work.
-|
+|https://github.com/mmaisterrena/Launchduino_Pro
 |-
 |Keith McMillen
 |QuNeo
