@@ -82,6 +82,20 @@ If your device is work, please tell me your device information.
 |AUDIO/MIDI Streaming
 |EP attr=Interrupt.<br/>https://github.com/mmaisterrena/Launchduino_Pro
 |-
+|Novation
+|Launchkey25 MK2
+|0x1235
+|0x007B
+|AUDIO/MIDI Streaming
+|EP attr=Interrupt.
+|-
+|Novation
+|Launchkey Mini
+|0x1235
+|0x0035
+|AUDIO/MIDI Streaming
+|EP attr=Interrupt.<br/>https://github.com/YuuichiAkagawa/USBH_MIDI/issues/42
+|-
 |Keith McMillen
 |QuNeo
 |0x1F38
