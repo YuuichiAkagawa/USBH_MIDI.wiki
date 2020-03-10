@@ -75,6 +75,13 @@ If your device is work, please tell me your device information.
 |AUDIO/MIDI Streaming
 |
 |-
+|AKAI
+|MIDI MIX
+|0x09E8
+|0x0031
+|AUDIO/MIDI Streaming
+|
+|-
 |Novation
 |LaunchPad Mini
 |0x1235
