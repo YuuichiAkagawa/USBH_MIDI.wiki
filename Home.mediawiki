@@ -1,4 +1,4 @@
-=== USBH_MIDI - USB MIDI class driver for Arduino USB Host Shield 2.0 Library ===
+=== USBH_MIDI - USB MIDI 1.0 class driver for Arduino USB Host Shield 2.0 Library ===
 
 If your device is work, please tell me your device information.
 
