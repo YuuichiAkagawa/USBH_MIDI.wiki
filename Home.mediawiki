@@ -136,6 +136,7 @@ If your device is work, please tell me your device information.
 |0x17A0
 |0x3548
 |AUDIO/MIDI Streaming
+|
 |-
 |ZOOM
 |G1on
