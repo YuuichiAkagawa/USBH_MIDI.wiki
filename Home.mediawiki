@@ -129,7 +129,7 @@ If your device is work, please tell me your device information.
 |0x2938
 |0x0102
 |AUDIO/MIDI Streaming
-|
+|[[SwitchScience-AidesTechnology-:-eVY1-Shield|USBMIDI_desc]]
 |-
 |Samson
 |Graphite M25
