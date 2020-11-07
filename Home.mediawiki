@@ -122,14 +122,14 @@ If your device is work, please tell me your device information.
 |0x1F38
 |0x001E
 |AUDIO/MIDI Streaming
-|
+|[[Keith-McMillen:QuNeo|USBMIDI_desc]]
 |-
 |SwitchScience/Aides Technology
 |eVY1 Shield
 |0x2938
 |0x0102
 |AUDIO/MIDI Streaming
-|[[SwitchScience-AidesTechnology-:-eVY1-Shield|USBMIDI_desc]]
+|[[SwitchScience-AidesTechnology:eVY1-Shield|USBMIDI_desc]]
 |-
 |Samson
 |Graphite M25
