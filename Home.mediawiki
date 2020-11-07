@@ -38,7 +38,7 @@ If your device is work, please tell me your device information.
 |0x0944
 |0x010f
 |AUDIO/MIDI Streaming
-|
+|[[AKAI:MPKmini|USBMIDI_desc]]
 |-
 |Roland
 |UM-ONE
