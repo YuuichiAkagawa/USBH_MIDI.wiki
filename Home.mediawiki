@@ -94,7 +94,7 @@ If your device is work, please tell me your device information.
 |0x1235
 |0x0036
 |AUDIO/MIDI Streaming
-|EP attr=Interrupt.<br/>https://github.com/mmaisterrena/Launchduino_Pro
+|EP attr=Interrupt.<br/>https://github.com/mmaisterrena/Launchduino_Pro<br/>[[Novation:LaunchPad-mini|USB desc]]
 |-
 |Novation
 |LaunchPad S
