@@ -1,0 +1,164 @@
+{| class="wikitable"
+!Product
+!PID
+|-
+|X-Station
+|0001
+|-
+|X-Station
+|0006
+|-
+|Speedio
+|0002
+|-
+|Xio
+|0005
+|-
+|Xio
+|0007
+|-
+|ReMOTE SL
+|0003
+|-
+|ReMOTE LE
+|0004
+|-
+|ReMOTE SL Compact
+|0008
+|-
+|Nocturn
+|000A
+|-
+|SL MkII
+|000B
+|-
+|ZeRO MkII
+|000C
+|-
+|Launchpad
+|000E
+|-
+|Thumper
+|000F
+|-
+|Nocturn Keyboard
+|0012
+|-
+|UltraNova
+|0011
+|-
+|MiniNova
+|001e
+|-
+|Mr. Reid
+|0017
+|-
+|Twitch
+|0018
+|-
+|Impulse 25
+|0019
+|-
+|Impulse 49
+|001a
+|-
+|Impulse 61
+|001b
+|-
+|ImpulseBootloader
+|1019
+|-
+|Launchkey 25
+|0030
+|-
+|Launchkey 49
+|0031
+|-
+|Launchkey 61
+|0032
+|-
+|Bass Station II
+|0033
+|-
+|LaunchControl
+|0034
+|-
+|LaunchControl 2-8
+|0047-004D
+|-
+|Launchkey Mini
+|0035
+|-
+|Launchkey Mk2 25
+|007B
+|-
+|Launchkey Mk2 49
+|007C
+|-
+|Launchkey Mk2 61
+|007D
+|-
+|Launchkey Mk2 25
+|7B7A
+|-
+|Launchkey Mk2 49
+|7C7A
+|-
+|Launchkey Mk2 61
+|7D7A
+|-
+|Launchpad S
+|0020
+|-
+|Launchpad S 2-16
+|0021-002f
+|-
+|Launchpad Mini
+|0036
+|-
+|Launchpad Mini 2-16
+|0037-0045
+|-
+|Launchpad Pro
+|0051
+|-
+|Launchpad Pro 2-16
+|0052-0060
+|-
+|Launch Control XL
+|0061
+|-
+|Launch Control XL 2-8
+|0062-0068
+|-
+|Launchpad MK2
+|0069
+|-
+|Launchpad MK2 2-16
+|006a-0078
+|-
+|Circuit
+|0079
+|-
+|Circuit Bootloader
+|1079
+|-
+|Peak
+|007E
+|-
+|Peak Bootloader
+|107E
+|-
+|Circuit Mono Station
+|007F
+|-
+|Circuit Mono Station BL
+|107F
+|-
+|SL MkIII
+|0101
+|-
+|SL MkIII Bootloader
+|1101
+|-
+|}
