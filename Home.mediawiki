@@ -143,5 +143,5 @@ If your device is work, please tell me your device information.
 |0x1686
 |0x0201
 |AUDIO/MIDI Streaming
-|
+|[[ZOOM:G1on|USBMIDI_desc]]
 |}
