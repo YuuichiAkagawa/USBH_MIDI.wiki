@@ -17,21 +17,21 @@ If your device is work, please tell me your device information.
 |0x0944
 |0x010d
 |AUDIO/MIDI Streaming
-|
+|[[KORG:nanoKEY|USBMIDI_desc]]
 |-
 |KORG
 |nanoPAD
 |0x0944
 |0x010e
 |AUDIO/MIDI Streaming
-|Trigger Pad not work
+|[[KORG:nanoPAD|USBMIDI_desc]]
 |-
 |KORG
 |nanoKONTROL
 |0x0944
 |0x010f
 |AUDIO/MIDI Streaming
-|
+|[[KORG:nanoKONTROL|USBMIDI_desc]]
 |-
 |KORG
 |MPK Mini (MK1)
@@ -45,7 +45,7 @@ If your device is work, please tell me your device information.
 |0x0582
 |0x012a
 |Vendor Specific
-|In/Out work.
+|In/Out work.<br>|[[Roland:UM-ONE|USBMIDI_desc]]
 |-
 |Yamaha
 |Portable Grand
@@ -74,6 +74,13 @@ If your device is work, please tell me your device information.
 |0x007C
 |AUDIO/MIDI Streaming
 |[[AKAI:MPKmini|USBMIDI_desc]]
+|-
+|AKAI
+|MPK mini MK3
+|0x09E8
+|0x0049
+|AUDIO/MIDI Streaming
+|[[AKAI:MPKmini-MK3|USBMIDI_desc]]
 |-
 |AKAI
 |MIDI MIX
@@ -116,6 +123,13 @@ If your device is work, please tell me your device information.
 |0x0035
 |AUDIO/MIDI Streaming
 |EP attr=Interrupt.<br/>https://github.com/YuuichiAkagawa/USBH_MIDI/issues/42
+|-
+|Novation
+|Launchkey Circuit
+|0x1235
+|0x0079
+|AUDIO/MIDI Streaming
+|https://github.com/felis/USB_Host_Shield_2.0/issues/563<br/>[[Novation:Circuit|USB desc]]
 |-
 |Keith McMillen
 |QuNeo
