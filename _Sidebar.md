@@ -6,3 +6,6 @@
 [[AKAI:FIRE]]  
 [[SwitchScience-AidesTechnology:eVY1-Shield]]  
 [[Keith-McMillen:QuNeo]]  
+
+**etc**  
+[[Novation-USB-Product-ID-List]]
