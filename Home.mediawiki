@@ -17,21 +17,21 @@ If your device is work, please tell me your device information.
 |0x0944
 |0x010d
 |AUDIO/MIDI Streaming
-|[[KORG:nanoKEY|USBMIDI_desc]]
+|[[KORG:nanoKEY|USB_MIDI_desc]]
 |-
 |KORG
 |nanoPAD
 |0x0944
 |0x010e
 |AUDIO/MIDI Streaming
-|[[KORG:nanoPAD|USBMIDI_desc]]
+|[[KORG:nanoPAD|USB_MIDI_desc]]
 |-
 |KORG
 |nanoKONTROL
 |0x0944
 |0x010f
 |AUDIO/MIDI Streaming
-|[[KORG:nanoKONTROL|USBMIDI_desc]]
+|[[KORG:nanoKONTROL|USB_MIDI_desc]]
 |-
 |KORG
 |MPK Mini (MK1)
@@ -45,7 +45,7 @@ If your device is work, please tell me your device information.
 |0x0582
 |0x012a
 |Vendor Specific
-|In/Out work.<br>|[[Roland:UM-ONE|USBMIDI_desc]]
+|In/Out work.<br>|[[Roland:UM-ONE|USB_MIDI_desc]]
 |-
 |Yamaha
 |Portable Grand
@@ -73,14 +73,14 @@ If your device is work, please tell me your device information.
 |0x09E8
 |0x007C
 |AUDIO/MIDI Streaming
-|[[AKAI:MPKmini|USBMIDI_desc]]
+|[[AKAI:MPKmini|USB_MIDI_desc]]
 |-
 |AKAI
 |MPK mini MK3
 |0x09E8
 |0x0049
 |AUDIO/MIDI Streaming
-|[[AKAI:MPKmini-MK3|USBMIDI_desc]]
+|[[AKAI:MPKmini-MK3|USB_MIDI_desc]]
 |-
 |AKAI
 |MIDI MIX
@@ -94,7 +94,7 @@ If your device is work, please tell me your device information.
 |0x09E8
 |0x0043
 |AUDIO/MIDI Streaming
-|[[AKAI:FIRE|USBMIDI_desc]]
+|[[AKAI:FIRE|USB_MIDI_desc]]
 |-
 |Novation
 |LaunchPad Mini
@@ -136,14 +136,14 @@ If your device is work, please tell me your device information.
 |0x1F38
 |0x001E
 |AUDIO/MIDI Streaming
-|[[Keith-McMillen:QuNeo|USBMIDI_desc]]
+|[[Keith-McMillen:QuNeo|USB_MIDI_desc]]
 |-
 |SwitchScience/Aides Technology
 |eVY1 Shield
 |0x2938
 |0x0102
 |AUDIO/MIDI Streaming
-|[[SwitchScience-AidesTechnology:eVY1-Shield|USBMIDI_desc]]
+|[[SwitchScience-AidesTechnology:eVY1-Shield|USB_MIDI_desc]]
 |-
 |Samson
 |Graphite M25
@@ -157,5 +157,5 @@ If your device is work, please tell me your device information.
 |0x1686
 |0x0201
 |AUDIO/MIDI Streaming
-|[[ZOOM:G1on|USBMIDI_desc]]
+|[[ZOOM:G1on|USB_MIDI_desc]]
 |}
