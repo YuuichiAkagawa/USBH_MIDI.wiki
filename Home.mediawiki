@@ -129,7 +129,7 @@ If your device is working, please share your device information.
 |0x1235
 |0x0079
 |AUDIO/MIDI Streaming
-|Support with v0.5.0 or later.<br>You must modify UHS2(Usb.cpp). [[https://github.com/felis/USB_Host_Shield_2.0/issues/563|See also]]<br/>[[Novation:Circuit|USB desc]]
+|Support with v0.5.0 or later.<br>You must modify UHS2(Usb.cpp). [https://github.com/felis/USB_Host_Shield_2.0/issues/563 See also]<br/>[[Novation:Circuit|USB desc]]
 |-
 |Keith McMillen
 |QuNeo
