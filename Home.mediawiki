@@ -2,7 +2,7 @@
 
 If your device is working, please share your device information.
 
-'''Device List'''
+'''List of reported devices'''
 {| class="wikitable"
 |-
 !Vendor
