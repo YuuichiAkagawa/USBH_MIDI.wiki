@@ -1,6 +1,9 @@
 ```
 01
 --
+String Descriptors:
+Manufacturer:		NUX
+Product:		NUX MG-300 AUDIO
 
 Device descriptor: 
 Descriptor Length:	12
