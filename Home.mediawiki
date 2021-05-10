@@ -45,7 +45,14 @@ If your device is working, please share your device information.
 |0x0582
 |0x012a
 |Vendor Specific
-|In/Out work.<br>|[[Roland:UM-ONE|USB_MIDI_desc]]
+|[[Roland:UM-ONE|USB_MIDI_desc]]
+|-
+|Roland
+|DUO CAPTURE-EX
+|0x0582
+|0x0159
+|Vendor Specific
+|[[Roland:DUO CAPTURE EX|USB_MIDI_desc]]
 |-
 |Yamaha
 |Portable Grand
@@ -158,4 +165,11 @@ If your device is working, please share your device information.
 |0x0201
 |AUDIO/MIDI Streaming
 |[[ZOOM:G1on|USB_MIDI_desc]]
+|-
+|NUX
+|MG-300
+|0x1FC9
+|0x8260
+|AUDIO/MIDI Streaming
+|Support with v0.6.0 or later.<br>[[NUX:MG 300|USB_MIDI_desc]]
 |}
