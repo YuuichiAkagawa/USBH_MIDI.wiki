@@ -10,5 +10,5 @@ USB Descriptors
 * [[Keith-McMillen:QuNeo]]  
 * [[ZOOM:G1on]]
 
-**etc**  
+**misc info**  
 * [[Novation-USB-Product-ID-List]]
