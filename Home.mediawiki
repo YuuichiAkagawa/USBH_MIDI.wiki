@@ -104,18 +104,25 @@ If your device is working, please share your device information.
 |[[AKAI:FIRE|USB_MIDI_desc]]
 |-
 |Novation
-|LaunchPad Mini
+|Launchpad Mini
 |0x1235
 |0x0036
 |AUDIO/MIDI Streaming
-|EP attr=Interrupt.<br/>https://github.com/mmaisterrena/Launchduino_Pro<br/>[[Novation:LaunchPad-mini|USB desc]]
+|EP attr=Interrupt.<br/>Use with USB Hub.<br/>https://github.com/mmaisterrena/Launchduino_Pro<br/>[[Novation:LaunchPad-mini|USB desc]]
 |-
 |Novation
-|LaunchPad S
+|Launchpad S
 |0x1235
 |0x0020
 |AUDIO/MIDI Streaming
 |EP attr=Interrupt.<br/>https://github.com/mmaisterrena/Launchduino_Pro
+|-
+|Novation
+|Launchpad X
+|0x1235
+|0x0103
+|AUDIO/MIDI Streaming
+|[[Novation:Launchpad-X|USB desc]]
 |-
 |Novation
 |Launchkey25 MK2
