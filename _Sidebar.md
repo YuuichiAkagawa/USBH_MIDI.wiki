@@ -4,6 +4,7 @@
 
 USB Descriptors
 * [[Novation:LaunchPad-mini]]  
+* [[Novation:Launchpad-X]  
 * [[AKAI:MPKmini]]  
 * [[AKAI:FIRE]]  
 * [[SwitchScience-AidesTechnology:eVY1-Shield]]  
