@@ -1,6 +1,9 @@
 ```
 01
 --
+String Descriptors:
+Manufacturer:		Aides Technology
+Product:		eVY1 MIDI
 
 Device descriptor: 
 Descriptor Length:	12
@@ -55,28 +58,28 @@ Intf.string:		00
 MS Interface descriptor
 07240100014100
 DescriptorSubtype: 01
-CS_INTERFACE :	MS_HEADER
+USB_DESCRIPTOR_CS_INTERFACE :	MS_HEADER
 MIDIStreaming SubClass Specification Release number: 0100
 wTotalLength:		0041
 
 MS Interface descriptor
 062402010100
 DescriptorSubtype: 02
-CS_INTERFACE :	MIDI_IN_JACK(Embedded)
+USB_DESCRIPTOR_CS_INTERFACE :	MIDI_IN_JACK(Embedded)
 JackType:	01
 JackID:		01
 
 MS Interface descriptor
 062402020200
 DescriptorSubtype: 02
-CS_INTERFACE :	MIDI_IN_JACK(External)
+USB_DESCRIPTOR_CS_INTERFACE :	MIDI_IN_JACK(External)
 JackType:	02
 JackID:		02
 
 MS Interface descriptor
 092403010301020100
 DescriptorSubtype: 03
-CS_INTERFACE :	MIDI_OUT_JACK(Embedded)
+USB_DESCRIPTOR_CS_INTERFACE :	MIDI_OUT_JACK(Embedded)
 JackType:	01
 JackID:		03
 NrInputPins:	01
@@ -85,7 +88,7 @@ NrInputPins:	01
 MS Interface descriptor
 092403020401010100
 DescriptorSubtype: 03
-CS_INTERFACE :	MIDI_OUT_JACK(External)
+USB_DESCRIPTOR_CS_INTERFACE :	MIDI_OUT_JACK(External)
 JackType:	02
 JackID:		04
 NrInputPins:	01
@@ -99,7 +102,7 @@ Polling interval:	00
 
 MS Endpoint descriptor
 0525010101
-CS_ENDPOINT :	MS_GENERAL
+USB_DESCRIPTOR_CS_ENDPOINT :	MS_GENERAL
 bNumEmbMIDIJack: 01
 01
 
@@ -111,7 +114,8 @@ Polling interval:	00
 
 MS Endpoint descriptor
 0525010103
-CS_ENDPOINT :	MS_GENERAL
+USB_DESCRIPTOR_CS_ENDPOINT :	MS_GENERAL
 bNumEmbMIDIJack: 01
 03
+
 ```
