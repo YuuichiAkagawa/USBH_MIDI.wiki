@@ -1,3 +1,4 @@
+```
 01
 --
 String Descriptors:
@@ -101,3 +102,4 @@ MS Endpoint descriptor
 USB_DESCRIPTOR_CS_ENDPOINT :	MS_GENERAL
 bNumEmbMIDIJack: 01
 30
+```
