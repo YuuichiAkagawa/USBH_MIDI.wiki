@@ -34,13 +34,19 @@ If your device is working, please share your device information.
 |[[KORG:nanoKONTROL|USB_MIDI_desc]]
 |-
 |KORG
+|microKEY Air 25
+|0x0944
+|0x0137
+|AUDIO/MIDI Streaming
+|[[KORG:microKEY_Air25|USB_MIDI_desc]]
+|-
+|KORG
 |MPK Mini (MK1)
 |0x0944
 |0x010f
 |AUDIO/MIDI Streaming
 |
-|-
-|Roland
+|-|Roland
 |UM-ONE
 |0x0582
 |0x012a
