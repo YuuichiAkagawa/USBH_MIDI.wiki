@@ -1,6 +1,9 @@
 ```
 01
 --
+String Descriptors:
+Manufacturer:		ZOOM Corporation
+Product:		ZOOM 1 Series
 
 Device descriptor: 
 Descriptor Length:	12
@@ -55,28 +58,28 @@ Intf.string:		00
 MS Interface descriptor
 07240100012500
 DescriptorSubtype: 01
-CS_INTERFACE :	MS_HEADER
+USB_DESCRIPTOR_CS_INTERFACE :	MS_HEADER
 MIDIStreaming SubClass Specification Release number: 0100
 wTotalLength:		0025
 
 MS Interface descriptor
 062402010A00
 DescriptorSubtype: 02
-CS_INTERFACE :	MIDI_IN_JACK(Embedded)
+USB_DESCRIPTOR_CS_INTERFACE :	MIDI_IN_JACK(Embedded)
 JackType:	01
 JackID:		0A
 
 MS Interface descriptor
 062402021E00
 DescriptorSubtype: 02
-CS_INTERFACE :	MIDI_IN_JACK(External)
+USB_DESCRIPTOR_CS_INTERFACE :	MIDI_IN_JACK(External)
 JackType:	02
 JackID:		1E
 
 MS Interface descriptor
 0924030114011E0100
 DescriptorSubtype: 03
-CS_INTERFACE :	MIDI_OUT_JACK(Embedded)
+USB_DESCRIPTOR_CS_INTERFACE :	MIDI_OUT_JACK(Embedded)
 JackType:	01
 JackID:		14
 NrInputPins:	01
@@ -85,7 +88,7 @@ NrInputPins:	01
 MS Interface descriptor
 0924030228010A0100
 DescriptorSubtype: 03
-CS_INTERFACE :	MIDI_OUT_JACK(External)
+USB_DESCRIPTOR_CS_INTERFACE :	MIDI_OUT_JACK(External)
 JackType:	02
 JackID:		28
 NrInputPins:	01
@@ -99,7 +102,7 @@ Polling interval:	00
 
 MS Endpoint descriptor
 052501010A
-CS_ENDPOINT :	MS_GENERAL
+USB_DESCRIPTOR_CS_ENDPOINT :	MS_GENERAL
 bNumEmbMIDIJack: 01
 0A
 
@@ -111,7 +114,8 @@ Polling interval:	00
 
 MS Endpoint descriptor
 0525010114
-CS_ENDPOINT :	MS_GENERAL
+USB_DESCRIPTOR_CS_ENDPOINT :	MS_GENERAL
 bNumEmbMIDIJack: 01
 14
+
 ```
