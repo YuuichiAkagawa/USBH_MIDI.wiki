@@ -46,7 +46,8 @@ If your device is working, please share your device information.
 |0x010f
 |AUDIO/MIDI Streaming
 |
-|-|Roland
+|-
+|Roland
 |UM-ONE
 |0x0582
 |0x012a
