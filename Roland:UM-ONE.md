@@ -1,6 +1,9 @@
 ```
 01
 --
+String Descriptors:
+Manufacturer:		Roland
+Product:		UM-ONE
 
 Device descriptor: 
 Descriptor Length:	12
@@ -75,4 +78,5 @@ Endpoint address:	81
 Attr.:			03(Interrupt)
 Max.pkt size:		0040
 Polling interval:	01
+
 ```
