@@ -47,6 +47,13 @@ If your device is working, please share your device information.
 |AUDIO/MIDI Streaming
 |
 |-
+|KORG
+|SQ-1
+|0x0944
+|0x012F
+|AUDIO/MIDI Streaming
+|[[KORG:SQ_1|USB_MIDI_desc]]
+|-
 |Roland
 |UM-ONE
 |0x0582
