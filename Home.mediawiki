@@ -62,6 +62,13 @@ If your device is working, please share your device information.
 |[[Roland:UM-ONE|USB_MIDI_desc]]
 |-
 |Roland
+|UM-ONE mk2
+|0x0582
+|0x012a
+|Vendor Specific
+|USB_MIDI_desc[[Roland:UM-ONE-mk2-comp|(COMP)]]/[[Roland:UM-ONE-mk2-tab|(TAB)]]
+|-
+|Roland
 |DUO CAPTURE-EX
 |0x0582
 |0x0159
