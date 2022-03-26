@@ -213,4 +213,36 @@ If your device is working, please share your device information.
 |0x8260
 |AUDIO/MIDI Streaming
 |Support with v0.6.0 or later.<br>[[NUX:MG 300|USB_MIDI_desc]]
+|-
+|Arturia
+|BeatStep
+|0x1C75
+|0x0206
+|AUDIO/MIDI Streaming
+|You must modify UHS2. [https://github.com/YuuichiAkagawa/USBH_MIDI/issues/73#issuecomment-1044560754 (issue#73)]<br>[[Arturia:BeatStep|USB_MIDI_desc]]
+|}
+
+{| class="wikitable"
+!colspan="6"|Unsupported device
+|-
+!Vendor
+!Product 
+!USB Vendor ID
+!USB Product ID
+!USB Class
+!Remarks
+|-
+|Line6
+|HX Stomp
+|0x0E41
+|0x4246
+|Vendor Specific
+|USB Hi-Speed dedicated [https://github.com/YuuichiAkagawa/USBH_MIDI/issues/75 (issue#75)]<br/>[[Line6:HX Stomp|USB_MIDI_desc]]
+|-
+|AKAI
+|MPC Studio 2
+|0x09E8
+|0x004A
+|Vendor Specific
+|USB Hi-Speed dedicated [https://github.com/YuuichiAkagawa/USBH_MIDI/issues/75 (issue#75)]<br/>[[AKAI:MPC Studio 2|USB_MIDI_desc]]
 |}
