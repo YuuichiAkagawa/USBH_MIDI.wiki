@@ -17,6 +17,9 @@
 |Xio
 |0007
 |-
+|ReMOTE
+|4661
+|-
 |ReMOTE SL
 |0003
 |-
@@ -40,6 +43,9 @@
 |-
 |Thumper
 |000F
+|-
+|Saffire 6 USB
+|0010
 |-
 |Nocturn Keyboard
 |0012
@@ -160,5 +166,83 @@
 |-
 |SL MkIII Bootloader
 |1101
+|-
+|Summit
+|0133
+|-
+|Summit Bootloader
+|1133
+|-
+|Launchkey Mini Mk3
+|0102
+|-
+|Launchkey Mini Mk3 BL
+|1102
+|-
+|Launchpad Mini Mk3
+|0113
+|-
+|Launchpad Mini Mk3
+|0113
+|-
+|Launchpad Mini Mk3 2-16
+|0114-0122
+|-
+|Launchpad Mini Mk3 BL
+|1113
+|-
+|Launchpad X
+|0103
+|-
+|Launchpad X 2-16
+|0104-0112
+|-
+|Launchpad X BL
+|1103
+|-
+|Launchpad Pro MK3
+|0123
+|-
+|Launchpad Pro MK3 2-16
+|0124-0132
+|-
+|Launchpad Pro MK3 BL
+|1123
+|-
+|Launchpadkey MK3 25
+|0134
+|-
+|Launchpadkey MK3 37
+|0135
+|-
+|Launchpadkey MK3 49
+|0136
+|-
+|Launchpadkey MK3 61
+|0137
+|-
+|Launchpadkey MK3 BL
+|1134
+|-
+|Launchpadkey MK3 BL
+|1135
+|-
+|Launchpadkey MK3 BL
+|1136
+|-
+|Launchpadkey MK3 BL
+|1137
+|-
+|FLKey Mini
+|013B
+|-
+|FLKey Mini BL
+|113B
+|-
+|FLKey 37
+|013D
+|-
+|FLKey 37 BL
+|113D
 |-
 |}
