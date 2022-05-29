@@ -224,8 +224,8 @@ If your device is working, please share your device information.
 |-
 |InstaChord
 |InstaChord
-|0x194F
-|0x020A
+|0x28E9
+|0x9574
 |AUDIO/MIDI Streaming
 |[[InstaChord:InstaChord|USB_MIDI_desc]]
 |-
