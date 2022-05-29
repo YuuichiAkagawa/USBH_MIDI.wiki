@@ -136,7 +136,8 @@ If your device is working, please share your device information.
 |0x09E8
 |0x0034
 |AUDIO/MIDI Streaming
-|[[AKAI:MPD218|USB_MIDI_desc]]|-
+|[[AKAI:MPD218|USB_MIDI_desc]]
+|-
 |Novation
 |Launchpad Mini
 |0x1235
@@ -220,6 +221,13 @@ If your device is working, please share your device information.
 |0x0206
 |AUDIO/MIDI Streaming
 |You must modify UHS2. [https://github.com/YuuichiAkagawa/USBH_MIDI/issues/73#issuecomment-1044560754 (issue#73)]<br>[[Arturia:BeatStep|USB_MIDI_desc]]
+|-
+|PreSonus
+|ATOM SQ
+|0x194F
+|0x020A
+|AUDIO/MIDI Streaming
+|[[PreSonus:ATOM SQ|USB_MIDI_desc]]
 |}
 
 {| class="wikitable"
