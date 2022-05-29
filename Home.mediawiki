@@ -222,6 +222,13 @@ If your device is working, please share your device information.
 |AUDIO/MIDI Streaming
 |You must modify UHS2. [https://github.com/YuuichiAkagawa/USBH_MIDI/issues/73#issuecomment-1044560754 (issue#73)]<br>[[Arturia:BeatStep|USB_MIDI_desc]]
 |-
+|InstaChord
+|InstaChord
+|0x194F
+|0x020A
+|AUDIO/MIDI Streaming
+|[[InstaChord:InstaChord|USB_MIDI_desc]]
+|-
 |PreSonus
 |ATOM SQ
 |0x194F
