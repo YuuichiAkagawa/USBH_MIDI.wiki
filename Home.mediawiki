@@ -208,13 +208,6 @@ If your device is working, please share your device information.
 |AUDIO/MIDI Streaming
 |[[ZOOM:G1on|USB_MIDI_desc]]
 |-
-|NUX
-|MG-300
-|0x1FC9
-|0x8260
-|AUDIO/MIDI Streaming
-|Support with v0.6.0 or later.<br>[[NUX:MG 300|USB_MIDI_desc]]
-|-
 |Arturia
 |BeatStep
 |0x1C75
@@ -235,6 +228,31 @@ If your device is working, please share your device information.
 |0x020A
 |AUDIO/MIDI Streaming
 |[[PreSonus:ATOM SQ|USB_MIDI_desc]]
+|}
+
+{| class="wikitable"
+!colspan="6"|Partially supported devices
+|-
+!Vendor
+!Product 
+!USB Vendor ID
+!USB Product ID
+!USB Class
+!Remarks
+|-
+|NUX
+|MG-300
+|0x1FC9
+|0x8260
+|AUDIO/MIDI Streaming
+|SysEx exceeding 64 bytes cannot be received.<br>[[NUX:MG 300|USB_MIDI_desc]]
+|-
+|NUX
+|MG-30
+|0x1FC9
+|0x8260
+|AUDIO/MIDI Streaming
+|SysEx exceeding 64 bytes cannot be received.<br>[[NUX:MG 30|USB_MIDI_desc]]
 |}
 
 {| class="wikitable"
