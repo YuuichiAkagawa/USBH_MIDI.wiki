@@ -27,6 +27,13 @@ If your device is working, please share your device information.
 |[[KORG:nanoKEY2|USB_MIDI_desc]]
 |-
 |KORG
+|nanoKEY Studio
+|0x0944
+|0x0133
+|AUDIO/MIDI Streaming
+|[[KORG:nanoKEY_Studio|USB_MIDI_desc]]
+|-
+|KORG
 |nanoPAD
 |0x0944
 |0x010e
@@ -174,11 +181,18 @@ If your device is working, please share your device information.
 |EP attr=Interrupt.<br/>https://github.com/YuuichiAkagawa/USBH_MIDI/issues/42
 |-
 |Novation
-|Launchkey Circuit
+|Circuit
 |0x1235
 |0x0079
 |AUDIO/MIDI Streaming
 |Support with v0.5.0 or later.<br>You must modify UHS2(Usb.cpp). [https://github.com/felis/USB_Host_Shield_2.0/issues/563 See also]<br/>[[Novation:Circuit|USB desc]]
+|-
+|Novation
+|Circuit Rhythm
+|0x1235
+|0x0138
+|AUDIO/MIDI Streaming
+|[[Novation:Circuit_Rhythm|USB desc]]
 |-
 |Keith McMillen
 |QuNeo
