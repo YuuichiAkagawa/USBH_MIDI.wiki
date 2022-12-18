@@ -181,6 +181,13 @@ If your device is working, please share your device information.
 |EP attr=Interrupt.<br/>https://github.com/YuuichiAkagawa/USBH_MIDI/issues/42
 |-
 |Novation
+|Launchpad Control XL MK2
+|0x1235
+|0x0061
+|AUDIO/MIDI Streaming
+|[[Novation:LaunchControl-XL-MK2|USB desc]]
+|-
+|Novation
 |Circuit
 |0x1235
 |0x0079
