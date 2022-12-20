@@ -241,7 +241,7 @@ If your device is working, please share your device information.
 |0x1C75
 |0x0502
 |AUDIO/MIDI Streaming
-|You must modify UHS2. [https://github.com/YuuichiAkagawa/USBH_MIDI/issues/73#issuecomment-1044560754 (issue#73)]<br>[[Arturia: DrumBrute_Impact|USB_MIDI_desc]]
+|You must modify UHS2. [https://github.com/YuuichiAkagawa/USBH_MIDI/issues/73#issuecomment-1044560754 (issue#73)]<br>[[Arturia: DrumBrute-Impact|USB_MIDI_desc]]
 |-
 |InstaChord
 |InstaChord
