@@ -115,7 +115,7 @@ If your device is working, please share your device information.
 |0x0763
 |0x3110
 |AUDIO/MIDI Streaming
-|[[M-AUDIO:KeyStation49mk3|USB_MIDI_desc]] External power supply required [https://github.com/YuuichiAkagawa/USBH_MIDI/issues/73 (issue#73)]
+|[[M-AUDIO:KeyStation49mk3|USB_MIDI_desc]]<br>External power supply required [https://github.com/YuuichiAkagawa/USBH_MIDI/issues/73 (issue#73)]
 |-
 |AKAI
 |MPK mini
