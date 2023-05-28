@@ -185,7 +185,7 @@ If your device is working, please share your device information.
 |0x1235
 |0x0103
 |AUDIO/MIDI Streaming
-|[[Novation:Launchpad-X|USB desc]]
+|[[Novation:Launchpad-X|USB_MIDI_desc]]
 |-
 |Novation
 |Launchkey25 MK2
@@ -206,7 +206,7 @@ If your device is working, please share your device information.
 |0x1235
 |0x0061
 |AUDIO/MIDI Streaming
-|[[Novation:LaunchControl-XL-MK2|USB desc]]
+|[[Novation:LaunchControl-XL-MK2|USB_MIDI_desc]]
 |-
 |Novation
 |Circuit
@@ -220,7 +220,7 @@ If your device is working, please share your device information.
 |0x1235
 |0x0138
 |AUDIO/MIDI Streaming
-|[[Novation:Circuit_Rhythm|USB desc]]
+|[[Novation:Circuit_Rhythm|USB_MIDI_desc]]
 |-
 |Keith McMillen
 |QuNeo
