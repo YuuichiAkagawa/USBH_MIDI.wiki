@@ -152,12 +152,26 @@ If your device is working, please share your device information.
 |AUDIO/MIDI Streaming
 |[[AKAI:MPD218|USB_MIDI_desc]]
 |-
+|AKAI
+|LPD8 mk2
+|0x09E8
+|0x004C
+|AUDIO/MIDI Streaming
+|[[AKAI:LPD8-mk2|USB_MIDI_desc]]
+|-
 |Novation
 |Launchpad Mini
 |0x1235
 |0x0036
 |AUDIO/MIDI Streaming
 |EP attr=Interrupt.<br/>Use with USB Hub.<br/>https://github.com/mmaisterrena/Launchduino_Pro<br/>[[Novation:LaunchPad-mini|USB desc]]
+|-
+|Novation
+|Launchpad Mini MK3
+|0x1235
+|0x0113
+|AUDIO/MIDI Streaming
+|[[Novation:LaunchPad-mini-mk3|USB desc]]
 |-
 |Novation
 |Launchpad S
