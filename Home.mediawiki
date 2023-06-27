@@ -277,6 +277,13 @@ If your device is working, please share your device information.
 |0x020A
 |AUDIO/MIDI Streaming
 |[[PreSonus:ATOM SQ|USB_MIDI_desc]]
+|-
+|ESI
+|Xjam
+|0x2573
+|0x0036
+|AUDIO/MIDI Streaming
+|[[ESI:Xjam|USB_MIDI_desc]]
 |}
 
 {| class="wikitable"
