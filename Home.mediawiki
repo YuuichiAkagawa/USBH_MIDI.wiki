@@ -68,6 +68,13 @@ If your device is working, please share your device information.
 |AUDIO/MIDI Streaming
 |[[KORG:SQ_1|USB_MIDI_desc]]
 |-
+|KORG
+|SQ-64
+|0x0944
+|0x0146
+|AUDIO/MIDI Streaming
+|[[KORG:SQ_64|USB_MIDI_desc]]
+|-
 |Roland
 |UM-ONE
 |0x0582
@@ -186,6 +193,13 @@ If your device is working, please share your device information.
 |0x0103
 |AUDIO/MIDI Streaming
 |[[Novation:Launchpad-X|USB_MIDI_desc]]
+|-
+|Novation
+|Launchpad Pro MK3
+|0x1235
+|0x0123
+|AUDIO/MIDI Streaming
+|[[Novation:Launchpad-Pro-mk3|USB_MIDI_desc]]
 |-
 |Novation
 |Launchkey25 MK2
