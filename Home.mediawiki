@@ -139,6 +139,13 @@ If your device is working, please share your device information.
 |[[AKAI:MPKmini-MK3|USB_MIDI_desc]]
 |-
 |AKAI
+|MPK mini plus
+|0x09E8
+|0x0054
+|AUDIO/MIDI Streaming
+|[[AKAI:MPKmini-plus|USB_MIDI_desc]]
+|-
+|AKAI
 |MIDI MIX
 |0x09E8
 |0x0031
