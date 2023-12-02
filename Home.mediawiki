@@ -75,6 +75,13 @@ If your device is working, please share your device information.
 |AUDIO/MIDI Streaming
 |[[KORG:SQ_64|USB_MIDI_desc]]
 |-
+|KORG
+|drumlogue
+|0x0944
+|0x014D
+|AUDIO/MIDI Streaming
+|[[KORG:drumlogue|USB_MIDI_desc]]
+|-
 |Roland
 |UM-ONE
 |0x0582
