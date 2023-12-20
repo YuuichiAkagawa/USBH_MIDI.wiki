@@ -244,6 +244,13 @@ If your device is working, please share your device information.
 |Support with v0.5.0 or later.<br>You must modify UHS2(Usb.cpp). [https://github.com/felis/USB_Host_Shield_2.0/issues/563 See also]<br/>[[Novation:Circuit|USB desc]]
 |-
 |Novation
+|Circuit Mono Station
+|0x1235
+|0x007F
+|AUDIO/MIDI Streaming
+|[[Novation:Circuit_MonoStation|USB_MIDI_desc]]
+|-
+|-|Novation
 |Circuit Rhythm
 |0x1235
 |0x0138
