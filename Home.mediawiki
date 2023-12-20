@@ -250,7 +250,7 @@ If your device is working, please share your device information.
 |AUDIO/MIDI Streaming
 |[[Novation:Circuit_MonoStation|USB_MIDI_desc]]
 |-
-|-|Novation
+|Novation
 |Circuit Rhythm
 |0x1235
 |0x0138
