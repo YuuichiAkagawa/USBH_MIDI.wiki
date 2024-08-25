@@ -122,7 +122,7 @@ If your device is working, please share your device information.
 |0x0499
 |0x1754
 |Vendor Specific
-|[[YAMAHA:SEQTRAK|USB_MIDI_desc]]<br>External power supply required
+|[[YAMAHA:SEQTRAK|USB_MIDI_desc]]
 |-
 |M-Audio
 |Keystation 61es
