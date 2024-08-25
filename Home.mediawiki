@@ -117,6 +117,13 @@ If your device is working, please share your device information.
 |Vendor Specific
 |Guitar Modeling AMP (Patches per SysEx)
 |-
+|Yamaha
+|SEQTRAK
+|0x0499
+|0x1754
+|Vendor Specific
+|[[YAMAHA:SEQTRAK|USB_MIDI_desc]]<br>External power supply required
+|-
 |M-Audio
 |Keystation 61es
 |0x0A4D
@@ -255,7 +262,14 @@ If your device is working, please share your device information.
 |0x1235
 |0x0138
 |AUDIO/MIDI Streaming
-|[[Novation:Circuit_Rhythm|USB_MIDI_desc]]
+|[[Novation:Circuit_Rhythm|USB_MIDI_desc]]<br>External power supply required
+|-
+|Novation
+|Circuit Tracks
+|0x1235
+|0x0139
+|AUDIO/MIDI Streaming
+|[[Novation:Circuit_Tracks|USB_MIDI_desc]]<br>External power supply required
 |-
 |Keith McMillen
 |QuNeo
