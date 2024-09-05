@@ -237,6 +237,13 @@ If your device is working, please share your device information.
 |EP attr=Interrupt.<br/>https://github.com/YuuichiAkagawa/USBH_MIDI/issues/42
 |-
 |Novation
+|Launchkey Mini 25 MK4
+|0x1235
+|0x0141
+|AUDIO/MIDI Streaming
+|[[Novation:Launchkey-mini25-mk4|USB_MIDI_desc]]
+|-
+|Novation
 |Launchpad Control XL MK2
 |0x1235
 |0x0061
