@@ -327,6 +327,13 @@ If your device is working, please share your device information.
 |AUDIO/MIDI Streaming
 |You must modify UHS2. [https://github.com/YuuichiAkagawa/USBH_MIDI/issues/73#issuecomment-1044560754 (issue#73)]<br>[[Arturia: DrumBrute-Impact|USB_MIDI_desc]]
 |-
+|Arturia
+|MicroFreak
+|0x1C75
+|0x0601
+|AUDIO/MIDI Streaming
+|[[Arturia: MicroFreak|USB_MIDI_desc]]
+|-
 |InstaChord
 |InstaChord
 |0x28E9
