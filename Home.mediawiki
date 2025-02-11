@@ -306,6 +306,13 @@ If your device is working, please share your device information.
 |AUDIO/MIDI Streaming
 |[[ZOOM:G1on|USB_MIDI_desc]]
 |-
+|ZOOM
+|MS-70CDR+
+|0x1686
+|0x07A1
+|AUDIO/MIDI Streaming
+|[[ZOOM:MS-CDR70+|USB_MIDI_desc]]
+|-
 |Arturia
 |BeatStep
 |0x1C75
