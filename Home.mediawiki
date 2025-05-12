@@ -362,13 +362,6 @@ If your device is working, please share your device information.
 |AUDIO/MIDI Streaming
 |[[ESI:Xjam|USB_MIDI_desc]]
 |-
-|NUX
-|MG-300
-|0x1FC9
-|0x8260
-|AUDIO/MIDI Streaming
-|SysEx exceeding 64 bytes cannot be received.<br>[[NUX:MG 300|USB_MIDI_desc]]
-|-
 |Modern MIDI
 |Timepod TP-001
 |0x04D8
