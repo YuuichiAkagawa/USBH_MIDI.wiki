@@ -361,6 +361,20 @@ If your device is working, please share your device information.
 |0x0036
 |AUDIO/MIDI Streaming
 |[[ESI:Xjam|USB_MIDI_desc]]
+|-
+|NUX
+|MG-300
+|0x1FC9
+|0x8260
+|AUDIO/MIDI Streaming
+|SysEx exceeding 64 bytes cannot be received.<br>[[NUX:MG 300|USB_MIDI_desc]]
+|-
+|Modern MIDI
+|Timepod TP-001
+|0x04D8
+|0xE514
+|AUDIO/MIDI Streaming
+|[[Modern MIDI:Timepod|USB_MIDI_desc]]
 |}
 
 {| class="wikitable"
@@ -386,20 +400,6 @@ If your device is working, please share your device information.
 |0x8260
 |AUDIO/MIDI Streaming
 |SysEx exceeding 64 bytes cannot be received.[https://github.com/felis/USB_Host_Shield_2.0/issues/725 (issue)]<br>[[NUX:MG 30|USB_MIDI_desc]]
-|-
-|NUX
-|MG-300
-|0x1FC9
-|0x8260
-|AUDIO/MIDI Streaming
-|SysEx exceeding 64 bytes cannot be received.<br>[[NUX:MG 300|USB_MIDI_desc]]
-|-
-|Modern MIDI
-|Timepod TP-001
-|0x04D8
-|0xE514
-|AUDIO/MIDI Streaming
-|[[Modern MIDI:Timepod|USB_MIDI_desc]]
 |}
 
 {| class="wikitable"
