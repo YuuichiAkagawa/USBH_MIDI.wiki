@@ -34,6 +34,13 @@ If your device is working, please share your device information.
 |[[KORG:nanoKEY_Studio|USB_MIDI_desc]]
 |-
 |KORG
+|nanoKEY Fold
+|0x0944
+|0x0303
+|AUDIO/MIDI Streaming
+|[[KORG:nanoKEY_Fold|USB_MIDI_desc]]
+|-
+|KORG
 |nanoPAD
 |0x0944
 |0x010e
