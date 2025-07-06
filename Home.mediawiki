@@ -128,7 +128,7 @@ If your device is working, please share your device information.
 |SEQTRAK
 |0x0499
 |0x1754
-|Vendor Specific
+|AUDIO/MIDI Streaming
 |[[YAMAHA:SEQTRAK|USB_MIDI_desc]]
 |-
 |M-Audio
