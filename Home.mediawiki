@@ -258,6 +258,13 @@ If your device is working, please share your device information.
 |[[Novation:LaunchControl-XL-MK2|USB_MIDI_desc]]
 |-
 |Novation
+|Launchpad Control XL 3
+|0x1235
+|0x0148
+|AUDIO/MIDI Streaming
+|[[Novation:LaunchControl-XL-3|USB_MIDI_desc]]
+|-
+|Novation
 |Circuit
 |0x1235
 |0x0079
